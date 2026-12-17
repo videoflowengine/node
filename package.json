@@ -1,0 +1,25 @@
+{
+  "name": "@videoflowengine/node",
+  "version": "0.1.0",
+  "description": "Node.js SDK for VideoFlowEngine: upload videos, get encrypted HLS streams, and manage your video library from your own server.",
+  "keywords": ["video", "hls", "video-streaming", "video-hosting", "sdk", "videoflowengine"],
+  "license": "MIT",
+  "homepage": "https://videoflowengine.com",
+  "repository": { "type": "git", "url": "git+https://github.com/videoflowengine/node.git" },
+  "bugs": { "url": "https://github.com/videoflowengine/node/issues" },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "sideEffects": false,
+  "scripts": { "test": "node --test test/*.test.js" }
+}
