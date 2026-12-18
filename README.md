@@ -53,6 +53,11 @@ Playing the result needs an HLS-capable player on your page, for example [hls.js
 const hls = new Hls(); hls.loadSource(url); hls.attachMedia(videoElement);
 ```
 
+## Examples
+
+- `examples/basic.mjs`: upload a file, wait for it, print the playback address.
+- `examples/nextjs`: a small Next.js app that uploads, lists and plays videos. See its README.
+
 ## Methods
 
 | Method | What it does |
